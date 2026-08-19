@@ -1,0 +1,6 @@
+{
+  "name": "AI Nova",
+  "description": "Learn AI, discover top AI tools, explore practical courses, tutorials, and master digital marketing skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
